@@ -1,0 +1,45 @@
+{
+  "A. Kehandalan": [
+    "Otomatisasi JTM UIW P2B",
+    "Pemasangan/Penggantian Komponen Jaringan UIW P2B",
+    "Rehabilitasi dan atau Rekonduktoring JTM UIW P2B"
+  ],
+  "B. Efisiensi": [
+    "Manajemen Trafo UIW P2B",
+    "Perbaikan Mutu Tegangan JTM UIW P2B",
+    "Rehabilitasi dan Perluasan JTR UIW P2B",
+    "Uprating JTM UIW P2B"
+  ],
+  "C. Sarana Pendukung Distribusi": [
+    "Sarana Pendukung Distribusi"
+  ],
+  "AO. Keandalan 5S": [
+    "Sempurna ROW",
+    "Sempurna Inspeksi",
+    "Sempurna Material",
+    "Sempurna Konstruksi",
+    "Sempurna Proteksi",
+    "Keandalan 5S"
+  ],
+  "AO. Recovery sistem": [
+    "Recovery dan SCADA"
+  ],
+  "AO. Komunikasi": [
+    "Komunikasi radio"
+  ],
+  "AO. Backup suplai dan siaga": [
+    "Backup suplai dan siaga"
+  ],
+  "AO. Peralatan kerja dan APD": [
+    "Peralatan kerja dan APD"
+  ],
+  "AO. Gudang logistik": [
+    "Gudang logistik"
+  ],
+  "AO. Sarana distribusi": [
+    "Sarana distribusi"
+  ],
+  "AO. Pendukung lainnya": [
+    "Pendukung lainnya"
+  ]
+}
